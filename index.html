@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TriWheel Motors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="brand">TriWheel Motors</a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#vehicles">Vehicles</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <span class="eyebrow">Premium 3-Wheeler Solutions</span>
+                <h1>Drive your business forward with TriWheel Motors</h1>
+                <p>Discover powerful passenger, cargo and electric three-wheelers engineered for efficiency, safety, and smooth city operations.</p>
+                <div class="hero-actions">
+                    <a href="#vehicles" class="btn btn-primary">Explore Vehicles</a>
+                    <a href="#contact" class="btn btn-secondary">Request a Quote</a>
+                </div>
+            </div>
+            <div class="hero-banner">
+                <div class="banner-card card-glow animate-fade-up">
+                    <h2>Ready-to-Roll Fleet</h2>
+                    <p>Fast delivery, easy finance, and support across India.</p>
+                </div>
+                <div class="hero-stats animate-fade-right">
+                    <div>
+                        <strong>95%</strong>
+                        <span>Customer Satisfaction</span>
+                    </div>
+                    <div>
+                        <strong>120+</strong>
+                        <span>Service Points</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="about" id="about">
+            <div class="container section-grid">
+                <div class="section-copy">
+                    <span class="eyebrow">Why TriWheel Motors</span>
+                    <h2>Trusted by drivers, fleet owners, and delivery services.</h2>
+                    <p>We specialize in high-value three-wheelers built for reliability, comfort, and low maintenance costs. Our vehicles are perfect for last-mile delivery, passenger routes, and urban cargo transport.</p>
+                </div>
+                <div class="feature-cards">
+                    <article class="feature-card animate-fade-up delay-1">
+                        <h3>Cost Efficient</h3>
+                        <p>Lower purchase price and fuel costs keep daily operations profitable.</p>
+                    </article>
+                    <article class="feature-card animate-fade-up delay-2">
+                        <h3>Strong Support</h3>
+                        <p>Comprehensive warranty, service network, and financing guides.</p>
+                    </article>
+                    <article class="feature-card animate-fade-up delay-3">
+                        <h3>Built to Last</h3>
+                        <p>Durable chassis and premium components for harsh Indian roads.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="vehicles" id="vehicles">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Our Fleet</span>
+                    <h2>Featured three-wheelers & pricing</h2>
+                </div>
+                <div class="vehicle-grid">
+                    <article class="vehicle-card animate-fade-up delay-1">
+                        <div class="vehicle-top">
+                            <h3>Passenger Auto</h3>
+                            <span class="tag">Best Seller</span>
+                        </div>
+                        <p class="price">₹2.60 Lakh</p>
+                        <ul>
+                            <li>Seating for 6 passengers</li>
+                            <li>35 km/l mileage</li>
+                            <li>Airy cabin with comfort seats</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Book a Demo</a>
+                    </article>
+                    <article class="vehicle-card animate-fade-up delay-2">
+                        <div class="vehicle-top">
+                            <h3>Cargo Loader</h3>
+                            <span class="tag">Heavy Duty</span>
+                        </div>
+                        <p class="price">₹3.20 Lakh</p>
+                        <ul>
+                            <li>500 kg payload capacity</li>
+                            <li>Strong reinforced frame</li>
+                            <li>Easy loading platform</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Get Pricing</a>
+                    </article>
+                    <article class="vehicle-card animate-fade-up delay-3">
+                        <div class="vehicle-top">
+                            <h3>Electric Rickshaw</h3>
+                            <span class="tag">Eco Friendly</span>
+                        </div>
+                        <p class="price">₹1.80 Lakh</p>
+                        <ul>
+                            <li>120 km range per charge</li>
+                            <li>Zero emissions, low running costs</li>
+                            <li>Fast charging support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Enquire Now</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-copy animate-fade-up">
+                    <span class="eyebrow">Get in touch</span>
+                    <h2>Ready to start your next route?</h2>
+                    <p>Send us your details and our sales team will connect with you within one business day.</p>
+                    <div class="contact-info">
+                        <p><strong>Phone:</strong> +91 98765 43210</p>
+                        <p><strong>Email:</strong> sales@triwheelmotors.in</p>
+                    </div>
+                </div>
+                <form class="contact-form animate-fade-up delay-1" id="contactForm">
+                    <label>
+                        <span>Name</span>
+                        <input type="text" id="name" placeholder="Your full name" required>
+                    </label>
+                    <label>
+                        <span>Phone</span>
+                        <input type="tel" id="phone" placeholder="+91 98765 43210" required>
+                    </label>
+                    <label>
+                        <span>Message</span>
+                        <textarea id="message" placeholder="Tell us about your requirement" rows="5" required></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p class="form-response" id="formResponse" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p>© 2026 TriWheel Motors. Crafted for modern small businesses.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
